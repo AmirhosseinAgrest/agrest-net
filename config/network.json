@@ -1,0 +1,33 @@
+{
+  "network": {
+    "name": "Agrest Net",
+    "version": "1.0.0",
+    "author": "Amirhossein Agrest",
+    "description": "Independent and Secure Internet Network"
+  },
+  "dns": {
+    "host": "127.0.0.1",
+    "port": 5380,
+    "protocol": "AGP"
+  },
+  "gateway": {
+    "host": "127.0.0.1",
+    "port": 5381,
+    "timeout": 30000
+  },
+  "registry": {
+    "host": "127.0.0.1",
+    "port": 5382
+  },
+  "tlds": [".agrest"],
+  "reserved_domains": [
+    "home.agrest",
+    "search.agrest",
+    "register.agrest",
+    "news.agrest",
+    "docs.agrest",
+    "admin.agrest",
+    "api.agrest",
+    "system.agrest"
+  ]
+}

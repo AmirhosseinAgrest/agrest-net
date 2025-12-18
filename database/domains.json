@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2024-01-01T00:00:00Z",
+    "last_updated": "2024-01-01T00:00:00Z",
+    "total_domains": 5
+  },
+  "tlds": {
+    ".agrest": {
+      "description": "Primary TLD for Agrest Network",
+      "status": "active",
+      "created": "2024-01-01"
+    }
+  },
+  "domains": {
+    "home.agrest": {
+      "id": "ag-d001",
+      "owner": "system",
+      "owner_id": "sys-001",
+      "path": "./sites/home.agrest",
+      "created": "2024-01-01T00:00:00Z",
+      "updated": "2024-01-01T00:00:00Z",
+      "status": "active",
+      "verified": true,
+      "meta": {
+        "title": "Agrest Net - Home",
+        "description": "Welcome to Agrest Network - The Independent Internet",
+        "keywords": ["agrest", "home", "network", "independent"],
+        "icon": "/favicon.ico"
+      },
+      "settings": {
+        "indexable": true,
+        "public": true
+      }
+    },
+    "search.agrest": {
+      "id": "ag-d002",
+      "owner": "system",
+      "owner_id": "sys-001",
+      "path": "./sites/search.agrest",
+      "created": "2024-01-01T00:00:00Z",
+      "updated": "2024-01-01T00:00:00Z",
+      "status": "active",
+      "verified": true,
+      "meta": {
+        "title": "Agrest Search",
+        "description": "Search the Agrest Network",
+        "keywords": ["search", "find", "agrest"],
+        "icon": "/favicon.ico"
+      },
+      "settings": {
+        "indexable": true,
+        "public": true
+      }
+    },
+    "register.agrest": {
+      "id": "ag-d003",
+      "owner": "system",
+      "owner_id": "sys-001",
+      "path": "./sites/register.agrest",
+      "created": "2024-01-01T00:00:00Z",
+      "updated": "2024-01-01T00:00:00Z",
+      "status": "active",
+      "verified": true,
+      "meta": {
+        "title": "Register Domain",
+        "description": "Register your .agrest domain",
+        "keywords": ["register", "domain", "agrest"],
+        "icon": "/favicon.ico"
+      },
+      "settings": {
+        "indexable": true,
+        "public": true
+      }
+    },
+    "news.agrest": {
+      "id": "ag-d004",
+      "owner": "system",
+      "owner_id": "sys-001",
+      "path": "./sites/news.agrest",
+      "created": "2024-01-01T00:00:00Z",
+      "updated": "2024-01-01T00:00:00Z",
+      "status": "active",
+      "verified": true,
+      "meta": {
+        "title": "Agrest News",
+        "description": "Latest news from Agrest Network",
+        "keywords": ["news", "updates", "agrest"],
+        "icon": "/favicon.ico"
+      },
+      "settings": {
+        "indexable": true,
+        "public": true
+      }
+    },
+    "docs.agrest": {
+      "id": "ag-d005",
+      "owner": "system",
+      "owner_id": "sys-001",
+      "path": "./sites/docs.agrest",
+      "created": "2024-01-01T00:00:00Z",
+      "updated": "2024-01-01T00:00:00Z",
+      "status": "active",
+      "verified": true,
+      "meta": {
+        "title": "Agrest Documentation",
+        "description": "Documentation for Agrest Network",
+        "keywords": ["docs", "documentation", "guide", "agrest"],
+        "icon": "/favicon.ico"
+      },
+      "settings": {
+        "indexable": true,
+        "public": true
+      }
+    }
+  }
+}

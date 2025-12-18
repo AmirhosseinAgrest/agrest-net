@@ -1,0 +1,100 @@
+<!-- sites/search.agrest/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrest Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="agrest://home.agrest" class="logo">
+                <span class="logo-icon">🌐</span>
+                <span class="logo-text">Agrest</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="agrest://home.agrest">Home</a></li>
+                <li><a href="agrest://search.agrest" class="active">Search</a></li>
+                <li><a href="agrest://register.agrest">Register Domain</a></li>
+                <li><a href="agrest://docs.agrest">Documentation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="search-hero" id="searchHero">
+            <div class="search-logo">
+                <span class="big-logo">🔍</span>
+                <h1>Agrest Search</h1>
+                <p>Search across the Agrest Network</p>
+            </div>
+            
+            <form class="search-form" id="searchForm">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Search by domain, title, or keyword..." 
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="search-btn">Search</button>
+                </div>
+                <div class="search-suggestions" id="suggestions"></div>
+            </form>
+
+            <div class="quick-searches">
+                <span>Popular searches:</span>
+                <button class="quick-tag" data-query="home">Home</button>
+                <button class="quick-tag" data-query="news">News</button>
+                <button class="quick-tag" data-query="docs">Documentation</button>
+                <button class="quick-tag" data-query="register">Register</button>
+            </div>
+        </section>
+
+        <section class="search-results" id="searchResults">
+            <div class="results-header">
+                <h2>Search results for: <span id="searchQuery"></span></h2>
+                <p id="resultsCount"></p>
+            </div>
+            
+            <div class="results-list" id="resultsList">
+            </div>
+
+            <div class="no-results" id="noResults">
+                <span class="no-results-icon">🔍</span>
+                <h3>No results found</h3>
+                <p>Try another keyword or register a new domain.</p>
+                <a href="agrest://register.agrest" class="btn-register">Register a new domain</a>
+            </div>
+        </section>
+
+        <section class="browse-all" id="browseAll">
+            <h2>🌐 Browse All Sites</h2>
+            <p>View all websites available on the Agrest Network</p>
+            
+            <div class="all-sites-grid" id="allSitesGrid">
+            </div>
+            
+            <div class="loading-indicator" id="loadingIndicator">
+                <div class="spinner"></div>
+                <span>Loading...</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>
+                <a href="agrest://home.agrest">🌐 Agrest Net</a> — 
+                Independent, secure, and free internet
+            </p>
+            <p>Designed by Amirhossein Agrest</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

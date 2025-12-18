@@ -1,0 +1,372 @@
+<!-- sites/docs.agrest/index.html -->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Agrest Net</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="agrest://home.agrest" class="logo">🌐 Agrest</a>
+            <div class="nav-links">
+    <a href="agrest://home.agrest">Home</a>
+    <a href="agrest://search.agrest">Search</a>
+    <a href="agrest://docs.agrest" class="active">Documentation</a>
+</div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+    <div class="sidebar-section">
+        <h3>🚀 Getting Started</h3>
+        <a href="#intro" class="active">Introduction</a>
+        <a href="#install">Install the Browser</a>
+        <a href="#first-site">Your First Site</a>
+    </div>
+
+    <div class="sidebar-section">
+        <h3>📝 Guide</h3>
+        <a href="#domain">Domain Registration</a>
+        <a href="#structure">Site Structure</a>
+        <a href="#upload">Uploading Files</a>
+    </div>
+
+    <div class="sidebar-section">
+        <h3>⚙️ Technical</h3>
+        <a href="#protocol">AGP Protocol</a>
+        <a href="#dns">DNS</a>
+        <a href="#security">Security</a>
+    </div>
+
+    <div class="sidebar-section">
+        <h3>📖 Reference</h3>
+        <a href="#api">API</a>
+        <a href="#errors">Error Codes</a>
+        <a href="#faq">FAQ</a>
+    </div>
+</aside>
+
+        <main class="content">
+            <section id="intro" class="doc-section">
+    <h1>📚 Agrest Net Documentation</h1>
+    <p class="lead">
+        Welcome to the official documentation of the Agrest network. This guide introduces you to every aspect of the platform.
+    </p>
+
+    <div class="info-box">
+        <strong>🌐 What is Agrest Net?</strong>
+        <p>
+            Agrest Net is an independent internet network designed to provide a secure, free, and censorship‑resistant environment.
+        </p>
+    </div>
+
+    <h2>Key Features</h2>
+    <ul>
+        <li>🔒 <strong>Security:</strong> End‑to‑end encryption</li>
+        <li>🚀 <strong>Performance:</strong> Optimized infrastructure</li>
+        <li>🌍 <strong>Independence:</strong> No external dependencies</li>
+        <li>💎 <strong>Free:</strong> Free domain registration</li>
+    </ul>
+</section>
+
+<section id="install" class="doc-section">
+    <h2>🔧 Installing the Agrest Browser</h2>
+    <p>To access the Agrest network, you need the dedicated Agrest browser.</p>
+
+    <h3>Requirements</h3>
+    <ul>
+        <li>Operating System: Windows 10+, macOS 10.15+, or Linux</li>
+        <li>Minimum 4 GB RAM</li>
+        <li>500 MB free disk space</li>
+    </ul>
+
+    <h3>Installation Steps</h3>
+    <div class="code-block">
+        <code>
+# Clone the project
+git clone https://github.com/agrest/agrest-net.git
+
+# Install dependencies
+cd agrest-browser
+npm install
+
+# Run
+npm start
+        </code>
+    </div>
+</section>
+
+<section id="first-site" class="doc-section">
+    <h2>🎯 Creating Your First Site</h2>
+    <p>Publish your first website on the Agrest network in just a few minutes.</p>
+
+    <h3>1. Folder Structure</h3>
+    <div class="code-block">
+        <code>
+my-site/
+├── index.html    # Main page (required)
+├── styles.css    # Styles (optional)
+└── script.js     # Scripts (optional)
+        </code>
+    </div>
+
+    <h3>2. Sample index.html</h3>
+    <div class="code-block">
+        <code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="fa" dir="rtl"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My Website&lt;/title&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+    &lt;script src="script.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </code>
+    </div>
+</section>
+
+            <section id="domain" class="doc-section">
+    <h2>📝 Domain Registration</h2>
+    <p>To register a .agrest domain, visit <a href="agrest://register.agrest">register.agrest</a>.</p>
+
+    <h3>Naming Rules</h3>
+    <table>
+        <tr>
+            <th>Rule</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Characters</td>
+            <td>a–z, 0–9, hyphen (-)</td>
+        </tr>
+        <tr>
+            <td>Length</td>
+            <td>3 to 30 characters</td>
+        </tr>
+        <tr>
+            <td>Start/End</td>
+            <td>Must not begin or end with a hyphen</td>
+        </tr>
+    </table>
+
+    <div class="warning-box">
+        <strong>⚠️ Reserved Domains</strong>
+        <p>The domains home, search, register, news, docs, admin, api, and system are reserved.</p>
+    </div>
+</section>
+
+            <section id="structure" class="doc-section">
+    <h2>📁 Site Structure</h2>
+
+    <h3>Allowed Files</h3>
+    <table>
+        <tr>
+            <th>Type</th>
+            <th>Extension</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>.html</td>
+            <td>Web pages</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>.css</td>
+            <td>Stylesheets</td>
+        </tr>
+        <tr>
+            <td>JavaScript</td>
+            <td>.js</td>
+            <td>Scripts</td>
+        </tr>
+        <tr>
+            <td>Images</td>
+            <td>.png, .jpg, .gif, .svg</td>
+            <td>Image files</td>
+        </tr>
+        <tr>
+            <td>Fonts</td>
+            <td>.woff, .woff2, .ttf</td>
+            <td>Font files</td>
+        </tr>
+        <tr>
+            <td>Data</td>
+            <td>.json</td>
+            <td>Data files</td>
+        </tr>
+    </table>
+</section>
+
+            <section id="protocol" class="doc-section">
+                <h2>⚙️ AGP Protocol</h2>
+<p>AGP (Agrest Protocol) is the dedicated communication protocol used within the Agrest network.</p>
+
+<h3>URL Format</h3>
+<div class="code-block">
+    <code>agrest://domain.agrest/path</code>
+</div>
+
+<h3>Request Format</h3>
+                <div class="code-block">
+                    <code>
+{
+  "version": "1.0",
+  "type": "PAGE_REQUEST",
+  "domain": "example.agrest",
+  "path": "/",
+  "method": "GET",
+  "timestamp": 1699999999999
+}
+                    </code>
+                </div>
+
+                <h3>Response Format</h3>
+                <div class="code-block">
+                    <code>
+{
+  "version": "1.0",
+  "status": 200,
+  "statusText": "OK",
+  "domain": "example.agrest",
+  "contentType": "text/html",
+  "content": "&lt;html&gt;...&lt;/html&gt;",
+  "assets": [...],
+  "timestamp": 1699999999999
+}
+                    </code>
+                </div>
+            </section>
+
+            <section id="dns" class="doc-section">
+                <h2>🌐 DNS System</h2>
+<p>The dedicated Agrest DNS is responsible for resolving .agrest domains.</p>
+
+                <h3>Ports</h3>
+                <table>
+                    <tr>
+                        <th>Service</th>
+<th>Port</th>
+                    </tr>
+                    <tr>
+                        <td>DNS Server</td>
+                        <td>5380</td>
+                    </tr>
+                    <tr>
+                        <td>Gateway</td>
+                        <td>5381</td>
+                    </tr>
+                    <tr>
+                        <td>Registry</td>
+                        <td>5382</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="security" class="doc-section">
+    <h2>🔒 Security</h2>
+
+    <div class="success-box">
+        <strong>✅ Security Features</strong>
+        <ul>
+            <li>Sandbox for code execution</li>
+            <li>Content Security Policy</li>
+            <li>Rate Limiting</li>
+            <li>Input Sanitization</li>
+        </ul>
+    </div>
+
+    <h3>Limitations</h3>
+    <ul>
+        <li>Maximum file size: 10 MB</li>
+        <li>Maximum requests: 100 per minute</li>
+        <li>External internet access: Disabled</li>
+    </ul>
+</section>
+
+            <section id="errors" class="doc-section">
+    <h2>❌ Error Codes</h2>
+    <table>
+        <tr>
+            <th>Code</th>
+            <th>Status</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>200</td>
+            <td>OK</td>
+            <td>Success</td>
+        </tr>
+        <tr>
+            <td>400</td>
+            <td>Bad Request</td>
+            <td>Invalid request</td>
+        </tr>
+        <tr>
+            <td>403</td>
+            <td>Forbidden</td>
+            <td>Access denied</td>
+        </tr>
+        <tr>
+            <td>404</td>
+            <td>Not Found</td>
+            <td>Not found</td>
+        </tr>
+        <tr>
+            <td>500</td>
+            <td>Server Error</td>
+            <td>Internal server error</td>
+        </tr>
+        <tr>
+            <td>503</td>
+            <td>Unavailable</td>
+            <td>Service unavailable</td>
+        </tr>
+    </table>
+</section>
+
+            <section id="faq" class="doc-section">
+    <h2>❓ Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <h4>Is domain registration free?</h4>
+        <p>Yes, registering a .agrest domain is completely free.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>Can I access the regular internet?</h4>
+        <p>No. The Agrest network is an independent network, and only .agrest domains are accessible.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>How do I update my site?</h4>
+        <p>Upload your new files on register.agrest.</p>
+    </div>
+
+    <div class="faq-item">
+        <h4>Is my data secure?</h4>
+        <p>Yes. All communications are encrypted, and data is stored locally.</p>
+    </div>
+</section>
+
+            <div class="doc-footer">
+    <p>📚 Documentation Version 1.0.0</p>
+    <p>Designed by <strong>Amirhossein Agrest</strong></p>
+</div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

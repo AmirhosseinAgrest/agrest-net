@@ -1,0 +1,121 @@
+/* sites/news.agrest/styles.css */
+:root {
+    --bg: #0a0a0f;
+    --bg2: #12121a;
+    --bg3: #1a1a25;
+    --text: #fff;
+    --text2: #a0a0b0;
+    --accent: #00d4ff;
+    --accent2: #7b2cbf;
+    --success: #4ade80;
+    --warning: #fbbf24;
+    --border: rgba(255,255,255,0.1);
+    --radius: 12px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+a { text-decoration: none; color: inherit; }
+
+.header { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 15px 30px; }
+.navbar { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 20px; font-weight: bold; background: linear-gradient(45deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.nav-links { display: flex; gap: 25px; }
+.nav-links a { color: var(--text2); transition: color 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+
+.main { max-width: 900px; margin: 0 auto; padding: 30px 20px; }
+
+.hero { text-align: center; padding: 50px 0; }
+.hero h1 { font-size: 38px; margin-bottom: 10px; }
+.hero p { color: var(--text2); font-size: 18px; }
+
+.featured-news {
+    background: linear-gradient(135deg, rgba(0,212,255,0.1), rgba(123,44,191,0.1));
+    border: 1px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 30px;
+    margin-bottom: 40px;
+}
+.featured-badge { display: inline-block; background: var(--accent); color: #000; padding: 5px 15px; border-radius: 20px; font-size: 13px; margin-bottom: 15px; }
+.featured-news h2 { font-size: 26px; margin-bottom: 10px; }
+.meta { color: var(--text2); font-size: 14px; margin-bottom: 15px; display: flex; gap: 20px; }
+.featured-news p { font-size: 16px; color: var(--text2); margin-bottom: 20px; }
+.read-more { color: var(--accent); font-weight: 500; }
+.read-more:hover { text-decoration: underline; }
+
+.news-section { margin-bottom: 50px; }
+.news-section h2 { font-size: 24px; margin-bottom: 25px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+
+.news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+
+.news-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 25px;
+    transition: all 0.3s;
+}
+.news-card:hover { border-color: var(--accent); transform: translateY(-5px); }
+.news-icon { font-size: 35px; margin-bottom: 15px; }
+.news-card h3 { font-size: 18px; margin-bottom: 10px; }
+.news-card p { color: var(--text2); font-size: 14px; margin-bottom: 15px; }
+.news-date { color: var(--text2); font-size: 13px; }
+
+.announcements { margin-bottom: 50px; }
+.announcements h2 { font-size: 24px; margin-bottom: 20px; }
+
+.announcement {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 15px;
+}
+.announcement.success { border-color: var(--success); background: rgba(74,222,128,0.05); }
+.ann-icon { font-size: 24px; }
+.ann-content h4 { margin-bottom: 5px; }
+.ann-content p { color: var(--text2); font-size: 14px; }
+
+.newsletter {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 40px;
+    text-align: center;
+}
+.newsletter h2 { margin-bottom: 10px; }
+.newsletter > p { color: var(--text2); margin-bottom: 25px; }
+.newsletter-form { display: flex; gap: 15px; max-width: 450px; margin: 0 auto; }
+.newsletter-form input {
+    flex: 1;
+    padding: 15px;
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 15px;
+}
+.newsletter-form input:focus { outline: none; border-color: var(--accent); }
+.newsletter-form button {
+    padding: 15px 30px;
+    background: linear-gradient(45deg, var(--accent), var(--accent2));
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.newsletter-form button:hover { transform: scale(1.05); }
+
+.footer { text-align: center; padding: 25px; color: var(--text2); border-top: 1px solid var(--border); margin-top: 50px; }
+.footer a { color: var(--accent); }
+
+@media (max-width: 600px) {
+    .navbar { flex-direction: column; gap: 15px; }
+    .newsletter-form { flex-direction: column; }
+}

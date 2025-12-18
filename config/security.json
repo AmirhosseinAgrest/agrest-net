@@ -1,0 +1,48 @@
+{
+  "security": {
+    "version": "1.0.0",
+    "encryption": {
+      "enabled": true,
+      "algorithm": "AES-256-GCM"
+    },
+    "sandbox": {
+      "enabled": true,
+      "allow_scripts": true,
+      "allow_external": false
+    },
+    "cors": {
+      "enabled": true,
+      "allow_origins": ["agrest://*"]
+    },
+    "rate_limit": {
+      "enabled": true,
+      "max_requests": 100,
+      "window_ms": 60000
+    },
+    "content_security": {
+      "block_dangerous_tags": true,
+      "sanitize_input": true,
+      "max_file_size_mb": 10
+    }
+  },
+  "blocked_patterns": [
+    "<script[^>]*>.*?eval\\(",
+    "javascript:",
+    "data:text/html"
+  ],
+  "allowed_file_types": [
+    ".html",
+    ".css",
+    ".js",
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".gif",
+    ".svg",
+    ".ico",
+    ".woff",
+    ".woff2",
+    ".ttf",
+    ".json"
+  ]
+}

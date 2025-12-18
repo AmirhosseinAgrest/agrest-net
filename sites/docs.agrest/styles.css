@@ -1,0 +1,135 @@
+/* sites/docs.agrest/styles.css */
+:root {
+    --bg: #0a0a0f;
+    --bg2: #12121a;
+    --bg3: #1a1a25;
+    --text: #fff;
+    --text2: #a0a0b0;
+    --accent: #00d4ff;
+    --accent2: #7b2cbf;
+    --success: #4ade80;
+    --warning: #fbbf24;
+    --error: #f87171;
+    --border: rgba(255,255,255,0.1);
+    --radius: 8px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.header { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 15px 30px; position: fixed; top: 0; left: 0; right: 0; z-index: 100; }
+.navbar { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 20px; font-weight: bold; background: linear-gradient(45deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.nav-links { display: flex; gap: 25px; }
+.nav-links a { color: var(--text2); }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); text-decoration: none; }
+
+.container { display: flex; margin-top: 60px; min-height: calc(100vh - 60px); }
+
+.sidebar {
+    width: 250px;
+    background: var(--bg2);
+    border-left: 1px solid var(--border);
+    padding: 25px;
+    position: fixed;
+    top: 60px;
+    right: 0;
+    bottom: 0;
+    overflow-y: auto;
+}
+
+.sidebar-section { margin-bottom: 25px; }
+.sidebar-section h3 { font-size: 14px; color: var(--text2); margin-bottom: 12px; }
+.sidebar-section a {
+    display: block;
+    color: var(--text2);
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 4px;
+    transition: all 0.2s;
+}
+.sidebar-section a:hover { background: var(--bg3); color: var(--text); text-decoration: none; }
+.sidebar-section a.active { background: rgba(0,212,255,0.1); color: var(--accent); }
+
+.content {
+    flex: 1;
+    margin-right: 250px;
+    padding: 40px 50px;
+    max-width: 900px;
+}
+
+.doc-section { margin-bottom: 60px; scroll-margin-top: 80px; }
+.doc-section h1 { font-size: 36px; margin-bottom: 15px; }
+.doc-section h2 { font-size: 26px; margin: 30px 0 15px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+.doc-section h3 { font-size: 20px; margin: 25px 0 15px; }
+.doc-section h4 { font-size: 16px; margin: 15px 0 10px; }
+.doc-section p { color: var(--text2); margin-bottom: 15px; }
+.doc-section ul, .doc-section ol { margin: 15px 0 15px 25px; color: var(--text2); }
+.doc-section li { margin-bottom: 8px; }
+.lead { font-size: 18px; color: var(--text); }
+
+.info-box, .warning-box, .success-box {
+    padding: 20px;
+    border-radius: var(--radius);
+    margin: 20px 0;
+}
+.info-box { background: rgba(0,212,255,0.1); border-right: 4px solid var(--accent); }
+.warning-box { background: rgba(251,191,36,0.1); border-right: 4px solid var(--warning); }
+.success-box { background: rgba(74,222,128,0.1); border-right: 4px solid var(--success); }
+.info-box strong, .warning-box strong, .success-box strong { display: block; margin-bottom: 8px; }
+.info-box p, .warning-box p, .success-box p { margin: 0; }
+
+.code-block {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin: 15px 0;
+    overflow-x: auto;
+}
+.code-block code {
+    font-family: 'Consolas', monospace;
+    font-size: 14px;
+    color: var(--accent);
+    white-space: pre;
+    display: block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: var(--bg2);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+th, td { padding: 12px 15px; text-align: right; border-bottom: 1px solid var(--border); }
+th { background: var(--bg3); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+tr:hover { background: rgba(255,255,255,0.02); }
+
+.faq-item {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 15px;
+}
+.faq-item h4 { margin: 0 0 10px; color: var(--accent); }
+.faq-item p { margin: 0; color: var(--text2); }
+
+.doc-footer {
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text2);
+}
+
+@media (max-width: 900px) {
+    .sidebar { display: none; }
+    .content { margin-right: 0; padding: 30px 20px; }
+}

@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_indexed": "2024-01-01T00:00:00Z",
+    "total_indexed": 5
+  },
+  "index": [
+    {
+      "domain": "home.agrest",
+      "title": "Agrest Net - Home",
+      "description": "Welcome to Agrest Network - The Independent Internet",
+      "keywords": ["agrest", "home", "network", "independent"],
+      "content_preview": "Welcome to Agrest Net, the independent and secure internet.",
+      "indexed_at": "2024-01-01T00:00:00Z",
+      "rank": 100
+    },
+    {
+      "domain": "search.agrest",
+      "title": "Agrest Search",
+      "description": "Search the Agrest Network",
+      "keywords": ["search", "find", "agrest"],
+      "content_preview": "Search all domains in the Agrest Network.",
+      "indexed_at": "2024-01-01T00:00:00Z",
+      "rank": 95
+    },
+    {
+      "domain": "register.agrest",
+      "title": "Register Domain",
+      "description": "Register your .agrest domain",
+      "keywords": ["register", "domain", "create"],
+      "content_preview": "Register your own .agrest domain and publish your website.",
+      "indexed_at": "2024-01-01T00:00:00Z",
+      "rank": 90
+    },
+    {
+      "domain": "news.agrest",
+      "title": "Agrest News",
+      "description": "Latest news from Agrest Network",
+      "keywords": ["news", "updates"],
+      "content_preview": "Latest updates and news from Agrest Network.",
+      "indexed_at": "2024-01-01T00:00:00Z",
+      "rank": 85
+    },
+    {
+      "domain": "docs.agrest",
+      "title": "Agrest Documentation",
+      "description": "Documentation for Agrest Network",
+      "keywords": ["docs", "documentation", "guide"],
+      "content_preview": "Complete documentation for Agrest Network.",
+      "indexed_at": "2024-01-01T00:00:00Z",
+      "rank": 80
+    }
+  ]
+}

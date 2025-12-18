@@ -1,0 +1,199 @@
+<!-- sites/register.agrest/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain Registration - Agrest Net</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="agrest://home.agrest" class="logo">
+                <span>🌐</span> Agrest
+            </a>
+            <div class="nav-links">
+                <a href="agrest://home.agrest">Home</a>
+                <a href="agrest://search.agrest">Search</a>
+                <a href="agrest://register.agrest" class="active">Register Domain</a>
+                <a href="agrest://docs.agrest">Documentation</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <h1>📝 Register a <span>.agrest</span> Domain</h1>
+            <p>Register your free domain and publish your website on the Agrest network.</p>
+        </section>
+
+        <section class="steps">
+            <div class="step active" data-step="1">
+                <span class="step-num">1</span>
+                <span>Choose Domain</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step" data-step="2">
+                <span class="step-num">2</span>
+                <span>Upload Files</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step" data-step="3">
+                <span class="step-num">3</span>
+                <span>Complete Registration</span>
+            </div>
+        </section>
+
+        <section class="form-section" id="step1">
+            <div class="card">
+                <h2>🔍 Choose a Domain Name</h2>
+                <p>Enter your desired name and check if it’s available.</p>
+                
+                <div class="domain-input-group">
+                    <input type="text" id="domainName" placeholder="Domain name"
+                           pattern="[a-z0-9-]+" minlength="3" maxlength="30">
+                    <span class="tld">.agrest</span>
+                    <button type="button" id="checkBtn" class="btn">Check</button>
+                </div>
+                
+                <div id="domainStatus" class="domain-status"></div>
+                
+                <div class="domain-rules">
+                    <h4>📋 Naming Rules:</h4>
+                    <ul>
+                        <li>Only lowercase English letters, numbers, and hyphens (-)</li>
+                        <li>Minimum 3 and maximum 30 characters</li>
+                        <li>Must not start or end with a hyphen</li>
+                    </ul>
+                </div>
+                
+                <button type="button" id="nextStep1" class="btn btn-primary" disabled>
+                    Next Step ←
+                </button>
+            </div>
+        </section>
+
+        <section class="form-section hidden" id="step2">
+            <div class="card">
+                <h2>📁 Upload Your Website Files</h2>
+                <p>Upload your HTML, CSS, and JavaScript files.</p>
+                
+                <div class="selected-domain">
+                    Selected domain: <strong id="selectedDomain"></strong>
+                </div>
+
+                <div class="form-group">
+                    <label>Site Title *</label>
+                    <input type="text" id="siteTitle" placeholder="Example: My Personal Website" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Site Description *</label>
+                    <textarea id="siteDescription" placeholder="A short description of your website..." required></textarea>
+                </div>
+
+                <div class="upload-section">
+                    <h3>📄 index.html (Required)</h3>
+                    <div class="upload-box" id="htmlUpload">
+                        <input type="file" id="htmlFile" accept=".html" hidden>
+                        <span class="upload-icon">📄</span>
+                        <span>Click or drag a file</span>
+                        <span class="file-name" id="htmlFileName"></span>
+                    </div>
+                </div>
+
+                <div class="upload-section">
+                    <h3>🎨 styles.css (Optional)</h3>
+                    <div class="upload-box" id="cssUpload">
+                        <input type="file" id="cssFile" accept=".css" hidden>
+                        <span class="upload-icon">🎨</span>
+                        <span>Click or drag a file</span>
+                        <span class="file-name" id="cssFileName"></span>
+                    </div>
+                </div>
+
+                <div class="upload-section">
+                    <h3>⚡ script.js (Optional)</h3>
+                    <div class="upload-box" id="jsUpload">
+                        <input type="file" id="jsFile" accept=".js" hidden>
+                        <span class="upload-icon">⚡</span>
+                        <span>Click or drag a file</span>
+                        <span class="file-name" id="jsFileName"></span>
+                    </div>
+                </div>
+
+                <div class="btn-group">
+                    <button type="button" id="prevStep2" class="btn">→ Previous Step</button>
+                    <button type="button" id="nextStep2" class="btn btn-primary" disabled>
+                        Next Step ←
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section hidden" id="step3">
+            <div class="card">
+                <h2>✅ Review & Finalize</h2>
+                <p>Review the information below and confirm your registration.</p>
+                
+                <div class="summary">
+                    <div class="summary-item">
+                        <span class="label">Domain:</span>
+                        <span class="value" id="summaryDomain"></span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Title:</span>
+                        <span class="value" id="summaryTitle"></span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Description:</span>
+                        <span class="value" id="summaryDesc"></span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Files:</span>
+                        <span class="value" id="summaryFiles"></span>
+                    </div>
+                </div>
+
+                <div class="terms">
+                    <label>
+                        <input type="checkbox" id="acceptTerms">
+                        <span>I accept the Agrest Network terms and conditions</span>
+                    </label>
+                </div>
+
+                <div class="btn-group">
+                    <button type="button" id="prevStep3" class="btn">→ Previous Step</button>
+                    <button type="button" id="submitBtn" class="btn btn-success" disabled>
+                        🚀 Register Domain
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section hidden" id="successSection">
+            <div class="card success-card">
+                <div class="success-icon">🎉</div>
+                <h2>Your domain has been successfully registered!</h2>
+                <p>Your website is now accessible on the Agrest network.</p>
+                
+                <div class="success-url">
+                    <span>agrest://</span><span id="finalDomain"></span>
+                </div>
+                
+                <div class="success-actions">
+                    <a href="#" id="visitSite" class="btn btn-primary">Visit Site</a>
+                    <a href="agrest://register.agrest" class="btn">Register Another Domain</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>🌐 <a href="agrest://home.agrest">Agrest Net</a> — Designed by Amirhossein Agrest</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

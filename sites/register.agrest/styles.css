@@ -1,0 +1,383 @@
+/* sites/register.agrest/styles.css */
+:root {
+    --bg: #0a0a0f;
+    --bg2: #12121a;
+    --bg3: #1a1a25;
+    --text: #ffffff;
+    --text2: #a0a0b0;
+    --accent: #00d4ff;
+    --accent2: #7b2cbf;
+    --success: #4ade80;
+    --error: #f87171;
+    --border: rgba(255,255,255,0.1);
+    --radius: 12px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.header {
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    background: linear-gradient(45deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-links { display: flex; gap: 25px; }
+.nav-links a { color: var(--text2); transition: color 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+
+.main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    background: linear-gradient(45deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p { color: var(--text2); font-size: 18px; }
+
+.steps {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: var(--bg3);
+    border-radius: 25px;
+    font-size: 14px;
+    color: var(--text2);
+    transition: all 0.3s;
+}
+
+.step.active {
+    background: linear-gradient(45deg, var(--accent), var(--accent2));
+    color: white;
+}
+
+.step.done { background: var(--success); color: white; }
+
+.step-num {
+    width: 24px;
+    height: 24px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+.step-line {
+    width: 40px;
+    height: 2px;
+    background: var(--border);
+}
+
+.card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 35px;
+}
+
+.card h2 { font-size: 24px; margin-bottom: 10px; }
+.card > p { color: var(--text2); margin-bottom: 25px; }
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text2);
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 15px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.domain-input-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.domain-input-group input {
+    flex: 1;
+    padding: 15px;
+    background: var(--bg3);
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    font-size: 18px;
+}
+
+.domain-input-group input:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.tld {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--accent);
+}
+.domain-status {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.domain-status.available {
+    display: block;
+    background: rgba(74, 222, 128, 0.1);
+    border: 1px solid var(--success);
+    color: var(--success);
+}
+
+.domain-status.taken {
+    display: block;
+    background: rgba(248, 113, 113, 0.1);
+    border: 1px solid var(--error);
+    color: var(--error);
+}
+
+.domain-status.error {
+    display: block;
+    background: rgba(248, 113, 113, 0.1);
+    border: 1px solid var(--error);
+    color: var(--error);
+}
+
+.domain-rules {
+    background: var(--bg3);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.domain-rules h4 { margin-bottom: 10px; font-size: 14px; }
+.domain-rules ul { margin-right: 20px; color: var(--text2); font-size: 13px; }
+.domain-rules li { margin-bottom: 5px; }
+
+.selected-domain {
+    background: linear-gradient(45deg, rgba(0,212,255,0.1), rgba(123,44,191,0.1));
+    border: 1px solid var(--accent);
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.selected-domain strong { color: var(--accent); }
+
+.upload-section {
+    margin-bottom: 20px;
+}
+
+.upload-section h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: var(--text2);
+}
+
+.upload-box {
+    border: 2px dashed var(--border);
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.upload-box:hover {
+    border-color: var(--accent);
+    background: rgba(0,212,255,0.05);
+}
+
+.upload-box.has-file {
+    border-color: var(--success);
+    background: rgba(74,222,128,0.05);
+}
+
+.upload-icon { font-size: 30px; display: block; margin-bottom: 10px; }
+.file-name { display: block; margin-top: 10px; color: var(--success); font-size: 14px; }
+
+.btn {
+    padding: 12px 25px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg3);
+    color: var(--text);
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn:hover { background: rgba(255,255,255,0.1); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-primary {
+    background: linear-gradient(45deg, var(--accent), var(--accent2));
+    border: none;
+    color: white;
+}
+
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 5px 20px rgba(0,212,255,0.3); }
+.btn-primary:disabled { transform: none; box-shadow: none; }
+
+.btn-success {
+    background: var(--success);
+    border: none;
+    color: #000;
+}
+
+.btn-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.summary {
+    background: var(--bg3);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.summary-item:last-child { border-bottom: none; }
+.summary-item .label { color: var(--text2); }
+.summary-item .value { color: var(--accent); font-weight: 500; }
+
+.terms {
+    margin-bottom: 20px;
+}
+
+.terms label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.terms input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--accent);
+}
+
+.success-card { text-align: center; }
+.success-icon { font-size: 80px; margin-bottom: 20px; }
+.success-card h2 { color: var(--success); margin-bottom: 10px; }
+
+.success-url {
+    background: var(--bg3);
+    padding: 20px 30px;
+    border-radius: 10px;
+    font-size: 22px;
+    margin: 25px 0;
+    font-family: monospace;
+}
+
+.success-url span:first-child { color: var(--text2); }
+.success-url span:last-child { color: var(--accent); }
+
+.success-actions { display: flex; gap: 15px; justify-content: center; }
+
+.hidden { display: none !important; }
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--text2);
+    border-top: 1px solid var(--border);
+    margin-top: 50px;
+}
+
+.footer a { color: var(--accent); }
+
+@media (max-width: 600px) {
+    .steps { flex-wrap: wrap; }
+    .step-line { display: none; }
+    .domain-input-group { flex-direction: column; }
+    .btn-group { flex-direction: column; }
+    .navbar { flex-direction: column; gap: 15px; }
+}
